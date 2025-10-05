@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "gistify": {
+      "type": "http",
+      "url": "https://localhost-48089baa.deco.host/mcp"
+    }
+  }
+}
